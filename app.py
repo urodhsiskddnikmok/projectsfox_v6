@@ -797,7 +797,7 @@ from concurrent.futures import ThreadPoolExecutor
 def start_bot():
     try:
             proxy = Proxy()
-            t = threading.Thread(target=proxy.run, args=("127.0.0.1", 1080))
+            t = threading.Thread(target=proxy.run, args=("127.0.0.1", 3000))
             t.start()
             threads.append(t)
             for t in threads:
